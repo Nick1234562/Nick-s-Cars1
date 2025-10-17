@@ -1,0 +1,75 @@
+#backg {
+    position: fixed;
+      right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -1;
+}
+
+.titl {
+    background-color: darkgreen;    
+    border: 1px solid white;
+}
+.header {
+    text-align: center;
+    background-color: darkgreen;
+    color: white;
+    border: 1px solid white;
+}
+#diff {
+    background-color: darkgreen;
+    color: white;
+    border: 1px solid white;
+}
+.text {
+    color: white;
+    background-color: rgb(37, 121, 65);
+    font-style:oblique;
+    font-weight: 600;
+    font-variant:small-caps;
+}
+#head {
+    text-align: center;
+    color: white;
+    background-color: darkgreen;
+    border: 1px solid white;
+}
+.pics {
+    background-color: rgb(37, 121, 65);
+    text-align: center;
+}
+#new {
+    text-align: center;
+}
+.dodge {
+    background-color: rgb(37, 121, 65);
+    text-align: center;
+    
+}
+.headd {
+    text-align: center;
+    background-color: darkgreen;
+    color: white;
+    
+}
+.pie {
+    background-color: rgb(37, 121, 65);
+
+}
+
+
+
+
+.header {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.header   {
+  font-family: "BBH Sans Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
